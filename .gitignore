@@ -1,0 +1,56 @@
+# ---------- Python / backend ----------
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+# Local SQLite database (recreated and seeded automatically on start)
+*.db
+*.sqlite
+*.sqlite3
+
+# ---------- Node / frontend ----------
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ---------- Environment and secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- Generated / runtime data ----------
+# Copies of uploaded import files (folder kept via .gitkeep)
+data/imports/*
+!data/imports/.gitkeep
+# Screenshots and other generated media
+docs/screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+!frontend/public/*.svg
+!assets/screenshots/*.png
+# Brief and reference material not needed to run the app
+data/source/
+
+# ---------- OS / editor ----------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.log
+tmp/
+temp/
